@@ -26,8 +26,6 @@ export default function Home() {
             We are crafting an exceptional new digital experience for Alpha Capital D. <br className="hidden md:block" /> Please check back soon.
           </p>
         </div>
-        
-        <div className="h-1 w-24 bg-gradient-to-r from-transparent via-[#ffd700] to-transparent opacity-50 rounded-full"></div>
       </div>
     </div>
   );
