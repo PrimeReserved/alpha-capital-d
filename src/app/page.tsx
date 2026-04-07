@@ -20,10 +20,10 @@ export default function Home() {
 
         <div className="space-y-4">
           <h1 className="text-4xl md:text-5xl font-black tracking-tight text-[#ffd700] drop-shadow-md">
-            Under Construction
+            Website Under Construction
           </h1>
           <p className="text-lg md:text-xl text-zinc-300 font-medium pb-8 drop-shadow-sm leading-relaxed max-w-xl mx-auto">
-            We are crafting an exceptional new digital experience for Alpha Capital D. <br className="hidden md:block" /> Please check back soon.
+            Please check back soon
           </p>
         </div>
       </div>
