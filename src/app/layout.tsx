@@ -18,9 +18,9 @@ export const metadata: Metadata = {
   keywords: ["Alpha Capital D", "Oil and Gas", "Nigeria", "Power Generation", "Civil Works", "Infrastructure", "EPIC", "Logistics", "Procurement"],
   authors: [{ name: "Alpha Capital D" }],
   icons: {
-    icon: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775519265/AlphaCapitalD-logo_qbqkkt.png",
-    shortcut: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775519265/AlphaCapitalD-logo_qbqkkt.png",
-    apple: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775519265/AlphaCapitalD-logo_qbqkkt.png"
+    icon: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775578889/alphacapitald-logo-main_ao61hj.png",
+    shortcut: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775578889/alphacapitald-logo-main_ao61hj.png",
+    apple: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775578889/alphacapitald-logo-main_ao61hj.png"
   },
   openGraph: {
     title: "Alpha Capital D | Integrated Services Ing Ltd",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "Alpha Capital D",
     images: [
       {
-        url: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775519265/AlphaCapitalD-logo_qbqkkt.png",
+        url: "https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775578889/alphacapitald-logo-main_ao61hj.png",
         width: 800,
         height: 600,
         alt: "Alpha Capital D Logo",

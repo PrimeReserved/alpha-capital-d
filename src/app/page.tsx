@@ -9,7 +9,7 @@ export default function Home() {
 
       <div className="relative z-10 flex flex-col items-center max-w-2xl mx-auto space-y-8">
         <Image
-          src="https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775519265/AlphaCapitalD-logo_qbqkkt.png"
+          src="https://res.cloudinary.com/dfwty72r9/image/upload/q_auto/f_auto/v1775578889/alphacapitald-logo-main_ao61hj.png"
           alt="Alpha Capital D Logo"
           width={280}
           height={120}
